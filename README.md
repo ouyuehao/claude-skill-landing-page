@@ -54,7 +54,9 @@ cp skills/landing-page-generator.md ~/.claude/skills/
 
 ---
 
-## 🖥️ Demo 预览
+## 🖥️ 在线 Demo
+
+👉 **[点击查看 Skill 生成的落地页效果](https://codesnap-mocha.vercel.app)**
 
 内置 **CodeSnap** 完整落地页示例：
 
